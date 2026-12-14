@@ -1,0 +1,92 @@
+# ENOSIM - Enterprise Network Operations,
+# Security & Infrastructure Management System
+
+devices = []
+incidents = []
+
+
+def register_device():
+    print("\n--- Register Network Device ---")
+
+    name = input("Device name: ")
+    ip_address = input("IP address: ")
+    device_type = input("Device type: ")
+
+    device = {
+        "name": name,
+        "ip_address": ip_address,
+        "type": device_type
+    }
+
+    devices.append(device)
+    print("Device registered successfully.")
+
+
+def view_devices():
+    print("\n--- Network Devices ---")
+
+    if not devices:
+        print("No devices registered.")
+        return
+
+    for device in devices:
+        print(device)
+
+
+def report_incident():
+    print("\n--- Report IT Incident ---")
+
+    title = input("Incident title: ")
+    description = input("Description: ")
+    severity = input("Severity (Low/Medium/High): ")
+
+    incident = {
+        "title": title,
+        "description": description,
+        "severity": severity,
+        "status": "Open"
+    }
+
+    incidents.append(incident)
+    print("Incident reported successfully.")
+
+
+def view_incidents():
+    print("\n--- Incident Records ---")
+
+    if not incidents:
+        print("No incidents reported.")
+        return
+
+    for incident in incidents:
+        print(incident)
+
+
+def main():
+    while True:
+        print("\n===== ENOSIM MENU =====")
+        print("1. Register Network Device")
+        print("2. View Network Devices")
+        print("3. Report IT Incident")
+        print("4. View Incidents")
+        print("5. Exit")
+
+        choice = input("Enter your choice: ")
+
+        if choice == "1":
+            register_device()
+        elif choice == "2":
+            view_devices()
+        elif choice == "3":
+            report_incident()
+        elif choice == "4":
+            view_incidents()
+        elif choice == "5":
+            print("Exiting ENOSIM.")
+            break
+        else:
+            print("Invalid choice. Try again.")
+
+
+if __name__ == "__main__":
+    main()
