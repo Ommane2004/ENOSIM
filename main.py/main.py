@@ -70,6 +70,7 @@ def main():
         print("3. Report IT Incident")
         print("4. View Incidents")
         print("5. Exit")
+        print("6. Project Information")
 
         choice = input("Enter your choice: ")
 
@@ -84,6 +85,10 @@ def main():
         elif choice == "5":
             print("Exiting ENOSIM.")
             break
+        elif choice == "6":
+            print("\nENOSIM - Network Operations and Security Management")
+            print("Version: 1.2")
+            print("Project: MCA Mini Project")
         else:
             print("Invalid choice. Try again.")
 
