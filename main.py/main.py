@@ -64,7 +64,7 @@ def view_incidents():
 
 def main():
     while True:
-        print("\n===== ENOSIM MENU =====")
+        print("\n===== ENOSIM v1.1 MENU =====")
         print("1. Register Network Device")
         print("2. View Network Devices")
         print("3. Report IT Incident")
